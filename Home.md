@@ -22,7 +22,7 @@
 # Generare un parallelepipedo di partenza e aggiungere i loop necessari per la realizzazione dei fori circolari
 ![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex2/master/img/tutorial/sotto%20sedia01.PNG)
 # Realizzare i fori circolari come illustrato al punto 2 del tutorial per il fianco della sedia e, con il comando Crease, definire quali elementi devono essere rettilinei (valore 1) e quali stondati (valore 0)
-![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex2/master/img/tutorial/schinale02.PNG)
+![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex2/master/img/tutorial/sotto%20sedia02.PNG)
 # Applicare 2 Iterations di Turbosmooth
 ![](https://raw.githubusercontent.com/ariannalottaroli/labmod17_ex2/master/img/tutorial/sotto%20sedia03.PNG)
 
